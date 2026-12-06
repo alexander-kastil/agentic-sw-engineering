@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 2026-12-06
+
+### Added
+
+- Class Builder footer at the end of `readme.md`: banner, the four facts in one 2x2 panel, Learning and Solutions links and a Send a request button, with its images in `_images/`.
+
 ## 2026-11-04
 
 ### Added
