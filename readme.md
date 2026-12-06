@@ -27,3 +27,25 @@ Copyright (c) 2026 Alexander Kastil / integrations.at. All rights reserved. Thes
 Participation in this project is also governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 For a commercial, non-profit, or training license, contact the author via [LinkedIn](https://www.linkedin.com/in/alexander-kastil/) or [email](mailto:alexander.kastil@integrations.at).
+
+<br>
+
+<p align="center">
+  <a href="https://integrations.at/de/#ki-schulung">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="_images/footer-class-builder-dark.webp">
+      <img src="_images/footer-class-builder-light.webp" width="100%" alt="Class Builder by integrations.at, part of the automated learning creation systems">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><a href="https://integrations.at/de/#ki-schulung"><img src="_images/footer-facts.webp" width="100%" alt="Produced with Class Builder, part of the integrations.at automated learning creation systems. Any subject, any level: the same systems produce learning content on any subject and at any level. From guide to full course: a written guide or narrated slides, up to an on-demand course with quizzes and a final exam. Regenerated, not outdated: when the process behind a course changes, the systems regenerate its material."></a></p>
+
+<p align="center"><img src="_images/footer-label-learning.webp" width="50%" alt="Learning"><img src="_images/footer-label-solutions.webp" width="50%" alt="Solutions"><a href="https://integrations.at/team-enablement/"><img src="_images/footer-link-1.webp" width="50%" alt="Learning: Training &amp; Team Enablement"></a><a href="https://integrations.at/knowledge-catalogue/"><img src="_images/footer-link-5.webp" width="50%" alt="Solutions: What We Build"></a><a href="https://integrations.at/team-enablement/in-depth-classes/"><img src="_images/footer-link-2.webp" width="50%" alt="Learning: Instructor-Led In-Depth Classes"></a><a href="https://integrations.at/ai-at-work/"><img src="_images/footer-link-6.webp" width="50%" alt="Solutions: AI at Work"></a><a href="https://integrations.at/team-enablement/course-production/"><img src="_images/footer-link-3.webp" width="50%" alt="Learning: E-Learning for Any Subject"></a><a href="https://integrations.at/agentic-engineering/"><img src="_images/footer-link-7.webp" width="50%" alt="Solutions: Agentic Engineering"></a><a href="https://integrations.at/team-enablement/agentic-educational-solutions/"><img src="_images/footer-link-4.webp" width="50%" alt="Learning: AI Tutors for Courses and Labs"></a><a href="https://integrations.at/enterprise-ai/"><img src="_images/footer-link-8.webp" width="50%" alt="Solutions: Enterprise AI"></a></p>
+
+<p align="center">
+  <br>
+  <b>Your onboarding programme, product launch or compliance briefing as a class or course.</b>
+  <br><br>
+  <a href="https://integrations.at/about/#contact"><img src="_images/footer-send-request.webp" width="260" height="56" alt="Send a request"></a>
+</p>
