@@ -17,7 +17,8 @@
       "A GitHub Copilot license with a credit allowance, or a configured bring-your-own-key (BYOK) endpoint. Usage-based billing makes this a required setup step, not an optional one."
     ],
     "durationDays": 4,
-    "image": "https://integrations.at/images/class-pictures/agentic-sw-engineering-gh-copilot-photo.webp"
+    "image": "https://integrations.at/images/class-pictures/agentic-sw-engineering-gh-copilot-photo-v2.webp",
+    "banner": "https://integrations.at/images/class-pictures/agentic-sw-engineering-gh-copilot.banner.webp"
   },
   "modules": [
     {
