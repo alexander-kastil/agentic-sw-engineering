@@ -1,0 +1,576 @@
+{
+  "schema": "class-builder-mapping/1",
+  "type": "it-training",
+  "slug": "agentic-sw-engineering",
+  "course": {
+    "title": "Agentic Software Engineering with GitHub Copilot",
+    "description": "Companion Material for Class Delivery by [Alexander Kastil](https://www.integrations.at/kontakt-impressum.aspx)",
+    "language": "en",
+    "lastUpdated": "2026-12-06",
+    "audience": [
+      "Software Engineers interested in leveraging AI agents to enhance their coding productivity and capabilities",
+      "Software Architects looking to understand how to integrate and manage AI agents within software development lifecycles",
+      "Team Leads and Managers aiming to explore how AI agents can be utilized to optimize team workflows and project outcomes"
+    ],
+    "prerequisites": [
+      "Experience with software development at a professional level",
+      "A GitHub Copilot license with a credit allowance, or a configured bring-your-own-key (BYOK) endpoint. Usage-based billing makes this a required setup step, not an optional one."
+    ],
+    "durationDays": 4,
+    "image": "https://integrations.at/images/class-pictures/agentic-sw-engineering-gh-copilot-photo.webp"
+  },
+  "modules": [
+    {
+      "number": 1,
+      "id": "01-fundamentals",
+      "title": "Fundamentals & Agent Mode Basics",
+      "knowledge": "demos/01-fundamentals/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "01-fundamentals/01-intro",
+          "title": "Getting Started & Configuring Copilot"
+        },
+        {
+          "id": "01-fundamentals/02-models",
+          "title": "Selecting Models"
+        },
+        {
+          "id": "01-fundamentals/03-context-window",
+          "title": "Context Window Optimization & Prompt Caching"
+        },
+        {
+          "id": "01-fundamentals/04-ai-assisted-coding",
+          "title": "AI-Assisted Coding Essentials"
+        },
+        {
+          "id": "01-fundamentals/05-agent-mode-basics",
+          "title": "Agent Mode Basics"
+        },
+        {
+          "id": "01-fundamentals/06-pr-code-review",
+          "title": "Pull Requests & Code Reviews"
+        },
+        {
+          "id": "01-fundamentals/07-terminal",
+          "title": "Working in the Terminal"
+        }
+      ],
+      "demos": [
+        {
+          "title": "Getting Started & Configuring Copilot",
+          "guide": "demos/01-fundamentals/01-intro/readme.md"
+        },
+        {
+          "title": "Selecting Models",
+          "guide": "demos/01-fundamentals/02-models/readme.md"
+        },
+        {
+          "title": "Context Window Optimization & Prompt Caching",
+          "guide": "demos/01-fundamentals/03-context-window/readme.md"
+        },
+        {
+          "title": "AI-Assisted Coding Essentials",
+          "guide": "demos/01-fundamentals/04-ai-assisted-coding/readme.md"
+        },
+        {
+          "title": "Agent Mode Basics",
+          "guide": "demos/01-fundamentals/05-agent-mode-basics/readme.md"
+        },
+        {
+          "title": "Pull Requests & Code Reviews",
+          "guide": "demos/01-fundamentals/06-pr-code-review/readme.md"
+        },
+        {
+          "title": "Working in the Terminal",
+          "guide": "demos/01-fundamentals/07-terminal/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Getting started",
+          "guide": "labs/01-get-started/readme.md"
+        },
+        {
+          "title": "Exercise - Update a web API with GitHub Copilot",
+          "guide": "labs/02-assisted-coding/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "02-agentic-harness",
+      "title": "GitHub Copilot Harness",
+      "knowledge": "demos/02-agentic-harness/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "02-agentic-harness/01-instructions",
+          "title": "Shaping Copilot with Instructions"
+        },
+        {
+          "id": "02-agentic-harness/02-prompts",
+          "title": "Reusable Prompt Workflows"
+        },
+        {
+          "id": "02-agentic-harness/03-mcp",
+          "title": "Model Context Protocol & MCP Registry"
+        },
+        {
+          "id": "02-agentic-harness/04-skills",
+          "title": "Reusable Domain Knowledge with Skills"
+        },
+        {
+          "id": "02-agentic-harness/05-agents",
+          "title": "Custom Agents"
+        },
+        {
+          "id": "02-agentic-harness/06-plugins",
+          "title": "Agent Plugins"
+        },
+        {
+          "id": "02-agentic-harness/07-memory",
+          "title": "Giving Copilot Memory"
+        },
+        {
+          "id": "02-agentic-harness/08-hooks",
+          "title": "GitHub Copilot Hooks"
+        },
+        {
+          "id": "02-agentic-harness/09-agent-interop",
+          "title": "Agent Interop: GitHub Copilot and Claude Code, One Repository"
+        }
+      ],
+      "demos": [
+        {
+          "title": "Shaping Copilot with Instructions",
+          "guide": "demos/02-agentic-harness/01-instructions/readme.md"
+        },
+        {
+          "title": "Reusable Prompt Workflows",
+          "guide": "demos/02-agentic-harness/02-prompts/readme.md"
+        },
+        {
+          "title": "Model Context Protocol & MCP Registry",
+          "guide": "demos/02-agentic-harness/03-mcp/readme.md"
+        },
+        {
+          "title": "Reusable Domain Knowledge with Skills",
+          "guide": "demos/02-agentic-harness/04-skills/readme.md"
+        },
+        {
+          "title": "Custom Agents",
+          "guide": "demos/02-agentic-harness/05-agents/readme.md"
+        },
+        {
+          "title": "Agent Plugins",
+          "guide": "demos/02-agentic-harness/06-plugins/readme.md"
+        },
+        {
+          "title": "Giving Copilot Memory",
+          "guide": "demos/02-agentic-harness/07-memory/readme.md"
+        },
+        {
+          "title": "GitHub Copilot Hooks",
+          "guide": "demos/02-agentic-harness/08-hooks/readme.md"
+        },
+        {
+          "title": "Agent Interop: GitHub Copilot and Claude Code, One Repository",
+          "guide": "demos/02-agentic-harness/09-agent-interop/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Configure GitHub Copilot instructions and create custom agents",
+          "guide": "labs/03-harness/readme.md"
+        },
+        {
+          "title": "Publish a Team Plugin Marketplace",
+          "guide": "labs/04-plugin-marketplace/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "03-agentic-coding",
+      "title": "Implementing Agentic Coding",
+      "knowledge": "demos/03-agentic-coding/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "03-agentic-coding/01-local-agents",
+          "title": "Using Local Agents and Agent Mode"
+        },
+        {
+          "id": "03-agentic-coding/02-cloud",
+          "title": "Delegating Tasks to Cloud Agents"
+        },
+        {
+          "id": "03-agentic-coding/03-orchestration",
+          "title": "Multi-Agent Orchestration with Subagents"
+        },
+        {
+          "id": "03-agentic-coding/04-browser-tools",
+          "title": "Agentic Browser Automation"
+        },
+        {
+          "id": "03-agentic-coding/05-upgrading",
+          "title": "Upgrading & Modernization"
+        },
+        {
+          "id": "03-agentic-coding/06-research",
+          "title": "Deep Research with /research"
+        },
+        {
+          "id": "03-agentic-coding/07-rubber-duck",
+          "title": "A Second Opinion with /rubber-duck"
+        }
+      ],
+      "demos": [
+        {
+          "title": "Using Local Agents and Agent Mode",
+          "guide": "demos/03-agentic-coding/01-local-agents/readme.md"
+        },
+        {
+          "title": "Delegating Tasks to Cloud Agents",
+          "guide": "demos/03-agentic-coding/02-cloud/readme.md"
+        },
+        {
+          "title": "Multi-Agent Orchestration with Subagents",
+          "guide": "demos/03-agentic-coding/03-orchestration/readme.md"
+        },
+        {
+          "title": "Agentic Browser Automation",
+          "guide": "demos/03-agentic-coding/04-browser-tools/readme.md"
+        },
+        {
+          "title": "Upgrading & Modernization",
+          "guide": "demos/03-agentic-coding/05-upgrading/readme.md"
+        },
+        {
+          "title": "Deep Research with /research",
+          "guide": "demos/03-agentic-coding/06-research/readme.md"
+        },
+        {
+          "title": "A Second Opinion with /rubber-duck",
+          "guide": "demos/03-agentic-coding/07-rubber-duck/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Orchestrate a Multi-Agent Build with One Prompt",
+          "guide": "labs/05-orchestration/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "04-agent-sessions",
+      "title": "Agent Sessions & Agents Window",
+      "knowledge": "demos/04-agent-sessions/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "04-agent-sessions/01-agents-window",
+          "title": "The Agents Window"
+        },
+        {
+          "id": "04-agent-sessions/02-host-protocol",
+          "title": "Agent Host Protocol (AHP vs ACP)"
+        },
+        {
+          "id": "04-agent-sessions/03-remote-sessions",
+          "title": "Remote Agent Sessions over SSH & Dev Tunnels"
+        },
+        {
+          "id": "04-agent-sessions/04-session-management",
+          "title": "Managing Sessions in the Agents Window"
+        }
+      ],
+      "demos": [
+        {
+          "title": "The Agents Window",
+          "guide": "demos/04-agent-sessions/01-agents-window/readme.md"
+        },
+        {
+          "title": "Agent Host Protocol (AHP vs ACP)",
+          "guide": "demos/04-agent-sessions/02-host-protocol/readme.md"
+        },
+        {
+          "title": "Remote Agent Sessions over SSH & Dev Tunnels",
+          "guide": "demos/04-agent-sessions/03-remote-sessions/readme.md"
+        },
+        {
+          "title": "Managing Sessions in the Agents Window",
+          "guide": "demos/04-agent-sessions/04-session-management/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Run Two Isolated Agent Sessions and Reconstruct What They Did",
+          "guide": "labs/06-agent-sessions/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "05-cli-sdk",
+      "title": "GitHub Copilot CLI & SDK",
+      "knowledge": "demos/05-cli-sdk/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "05-cli-sdk/01-cli",
+          "title": "GitHub Copilot CLI"
+        },
+        {
+          "id": "05-cli-sdk/02-sdk",
+          "title": "GitHub Copilot SDK"
+        }
+      ],
+      "demos": [
+        {
+          "title": "GitHub Copilot CLI",
+          "guide": "demos/05-cli-sdk/01-cli/readme.md"
+        },
+        {
+          "title": "GitHub Copilot SDK",
+          "guide": "demos/05-cli-sdk/02-sdk/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Integrate an AI Agent into existing apps using GitHub Copilot SDK",
+          "guide": "labs/07-copilot-sdk/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "06-copilot-app",
+      "title": "GitHub Copilot App",
+      "knowledge": "demos/06-copilot-app/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "06-copilot-app/01-overview",
+          "title": "Meet the Desktop Agents App"
+        },
+        {
+          "id": "06-copilot-app/02-setup",
+          "title": "Set Up Your Workspace: Projects, Customize & Sync"
+        },
+        {
+          "id": "06-copilot-app/03-my-work",
+          "title": "My Work: Picking Up the Day"
+        },
+        {
+          "id": "06-copilot-app/04-sessions",
+          "title": "Sessions from Issues, Prompts & Pull Requests"
+        },
+        {
+          "id": "06-copilot-app/05-validation-loop",
+          "title": "The Validation Loop"
+        },
+        {
+          "id": "06-copilot-app/06-automations",
+          "title": "Automations: Creating Them in the UI"
+        },
+        {
+          "id": "06-copilot-app/07-automation-runs",
+          "title": "Automations: Running & Maintaining Them"
+        }
+      ],
+      "demos": [
+        {
+          "title": "Meet the Desktop Agents App",
+          "guide": "demos/06-copilot-app/01-overview/readme.md"
+        },
+        {
+          "title": "Set Up Your Workspace: Projects, Customize & Sync",
+          "guide": "demos/06-copilot-app/02-setup/readme.md"
+        },
+        {
+          "title": "My Work: Picking Up the Day",
+          "guide": "demos/06-copilot-app/03-my-work/readme.md"
+        },
+        {
+          "title": "Sessions from Issues, Prompts & Pull Requests",
+          "guide": "demos/06-copilot-app/04-sessions/readme.md"
+        },
+        {
+          "title": "The Validation Loop",
+          "guide": "demos/06-copilot-app/05-validation-loop/readme.md"
+        },
+        {
+          "title": "Automations: Creating Them in the UI",
+          "guide": "demos/06-copilot-app/06-automations/readme.md"
+        },
+        {
+          "title": "Automations: Running & Maintaining Them",
+          "guide": "demos/06-copilot-app/07-automation-runs/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Ship a Verified Pull Request from the Copilot Desktop App",
+          "guide": "labs/08-copilot-app/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "07-agentic-devops",
+      "title": "Agentic DevOps",
+      "knowledge": "demos/07-agentic-devops/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "07-agentic-devops/01-iac",
+          "title": "IaC & Configuration"
+        },
+        {
+          "id": "07-agentic-devops/02-cicd",
+          "title": "CI/CD with GitHub Actions"
+        },
+        {
+          "id": "07-agentic-devops/03-testing",
+          "title": "Testing using Copilot"
+        },
+        {
+          "id": "07-agentic-devops/04-documentation",
+          "title": "Using Copilot for Documentation"
+        }
+      ],
+      "demos": [
+        {
+          "title": "IaC & Configuration",
+          "guide": "demos/07-agentic-devops/01-iac/readme.md"
+        },
+        {
+          "title": "CI/CD with GitHub Actions",
+          "guide": "demos/07-agentic-devops/02-cicd/readme.md"
+        },
+        {
+          "title": "Testing using Copilot",
+          "guide": "demos/07-agentic-devops/03-testing/readme.md"
+        },
+        {
+          "title": "Using Copilot for Documentation",
+          "guide": "demos/07-agentic-devops/04-documentation/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Resolve GitHub issues using GitHub Copilot",
+          "guide": "labs/09-devops/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "08-governance",
+      "title": "Governance, Cost & Observability",
+      "knowledge": "demos/08-governance/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "08-governance/01-permissions",
+          "title": "Trust, Safety & the Permission Model"
+        },
+        {
+          "id": "08-governance/02-cost-byok",
+          "title": "Cost, AI Credits & Bring Your Own Key"
+        },
+        {
+          "id": "08-governance/03-enterprise-control",
+          "title": "Enterprise Control of the Harness"
+        },
+        {
+          "id": "08-governance/04-compliance",
+          "title": "EU AI Act, GDPR & Accessibility Compliance"
+        }
+      ],
+      "demos": [
+        {
+          "title": "Trust, Safety & the Permission Model",
+          "guide": "demos/08-governance/01-permissions/readme.md"
+        },
+        {
+          "title": "Cost, AI Credits & Bring Your Own Key",
+          "guide": "demos/08-governance/02-cost-byok/readme.md"
+        },
+        {
+          "title": "Enterprise Control of the Harness",
+          "guide": "demos/08-governance/03-enterprise-control/readme.md"
+        },
+        {
+          "title": "EU AI Act, GDPR & Accessibility Compliance",
+          "guide": "demos/08-governance/04-compliance/readme.md"
+        }
+      ],
+      "labs": []
+    },
+    {
+      "number": 9,
+      "id": "09-plan-spec-deliver",
+      "title": "Plan, Specify, Deliver",
+      "knowledge": "demos/09-plan-spec-deliver/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "09-plan-spec-deliver/01-analysis",
+          "title": "Brownfield Analysis: Harvest the Current State"
+        },
+        {
+          "id": "09-plan-spec-deliver/02-planning",
+          "title": "Planning with Agents"
+        },
+        {
+          "id": "09-plan-spec-deliver/03-introduction",
+          "title": "Why Spec-Driven Development"
+        },
+        {
+          "id": "09-plan-spec-deliver/04-spec-driven-workflow",
+          "title": "The Spec-Driven Workflow"
+        },
+        {
+          "id": "09-plan-spec-deliver/05-sample-case",
+          "title": "Sample Case: Implement a Product Feature"
+        }
+      ],
+      "demos": [
+        {
+          "title": "Brownfield Analysis: Harvest the Current State",
+          "guide": "demos/09-plan-spec-deliver/01-analysis/readme.md"
+        },
+        {
+          "title": "Planning with Agents",
+          "guide": "demos/09-plan-spec-deliver/02-planning/readme.md"
+        },
+        {
+          "title": "Why Spec-Driven Development",
+          "guide": "demos/09-plan-spec-deliver/03-introduction/readme.md"
+        },
+        {
+          "title": "The Spec-Driven Workflow",
+          "guide": "demos/09-plan-spec-deliver/04-spec-driven-workflow/readme.md"
+        },
+        {
+          "title": "Sample Case: Implement a Product Feature",
+          "guide": "demos/09-plan-spec-deliver/05-sample-case/readme.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Lab: Harvest the Current State of Vacancy Tracking",
+          "guide": "labs/10-plan-spec-deliver/01-analyze/readme.md"
+        },
+        {
+          "title": "Lab: Ship a Feature with GitHub Spec Kit",
+          "guide": "labs/10-plan-spec-deliver/02-plan-spec-deliver/readme.md"
+        }
+      ]
+    }
+  ]
+}
