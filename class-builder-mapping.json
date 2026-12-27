@@ -4,7 +4,7 @@
   "slug": "agentic-sw-engineering",
   "course": {
     "title": "Agentic Software Engineering with GitHub Copilot",
-    "description": "Companion Material for Class Delivery by [Alexander Kastil](https://www.integrations.at/kontakt-impressum.aspx)",
+    "description": "Hand real development work to GitHub Copilot agents and stay in charge of the result, in VS Code, in the cloud, on the command line and in the desktop app. You shape the agent harness for your repository with instructions, skills, custom agents, hooks, plugins and your own MCP servers, then have subagents build in parallel and check their own web changes in the browser. With the GitHub Copilot SDK you put an agent into your own application, and Copilot helps you write infrastructure as code, GitHub Actions pipelines and tests. Architects and team leads learn to limit what an agent may do, to read what it costs and to trace its work. The class closes with spec-driven development, from the analysis of an existing system to a feature built to a written specification.",
     "language": "en",
     "lastUpdated": "2026-12-06",
     "audience": [
