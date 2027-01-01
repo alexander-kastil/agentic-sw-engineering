@@ -113,12 +113,12 @@ A README or a team guide can link straight to Browse, optionally with a search t
 
 ## Demo: Publish demo-quality through the Class Marketplace
 
-The catalog already ships in [`06-plugins/`](../), so this demo registers it, installs from it and watches what each surface does. Run the commands from the root of your clone of this repository.
+The catalog already ships in [`06-plugins/`](../), so this demo registers it, installs from it and watches what each surface does. Run the commands from the `06-plugins` folder.
 
 ### Step 1: Register the folder as a marketplace
 
 ```bash
-copilot plugin marketplace add ./demos/02-agentic-harness/06-plugins
+copilot plugin marketplace add "$PWD"
 copilot plugin marketplace browse class-plugins
 ```
 
@@ -154,7 +154,7 @@ Plugin servers:
 
 ### Step 3: Bump the version and run the update
 
-Open `demos/02-agentic-harness/06-plugins/01-authoring/demo-quality-plugin/plugin.json` and change `"version": "1.0.0"` to `"version": "1.1.0"`. Then:
+Open `01-authoring/demo-quality-plugin/plugin.json` and change `"version": "1.0.0"` to `"version": "1.1.0"`. Then:
 
 ```bash
 copilot plugin list
@@ -178,7 +178,7 @@ The list already shows `v1.1.0` before the update runs, and the update has nothi
 4. Enter the folder as a `file:///` URI and press Enter:
 
 ```text
-file:///<path-to-your-clone>/demos/02-agentic-harness/06-plugins
+file:///<path-to>/06-plugins
 ```
 
 Expected: **Browse** gains a section named after the folder path with `demo-quality` and an **Install** button. Select **Install**, then **Trust** in the **Trust Plugins from ...** dialog. **Plugins** now lists `demo-quality` under **User** with `1 agent • 1 skill`, and **MCP Servers** and **Hooks** each count one entry. VS Code loads the agent and the hook that Claude Code ignored, because it reads `com.github.copilot/`.

@@ -62,7 +62,7 @@ Choose the narrowest tool that does the job. If the task is a web page, the brow
 
 The goal is to see the full change-then-verify loop end to end: an agent loads a running local app, finds a console error, screenshots the broken state, fixes the code, and confirms the fix in the same browser.
 
-1. Start a local web app from `src/` (for example the `food-app` or the `angular` project) and note the URL it serves, such as `http://localhost:4200`. Leave it running.
+1. Start a local web app from `src/` (for example the `food-app` or the `devops-app` project) and note the URL it serves, such as `http://localhost:4200`. Leave it running.
 2. In VS Code 1.127 or later, open the workspace and start an agent session in Agent Mode. Browser tools are on by default, so no MCP server or extra configuration is required.
 3. Prompt the agent: "Open `http://localhost:4200`, read the browser console, and take a screenshot of the current page." Approve the tab-share request and the per-site permission prompt when they appear.
 4. The agent pipes the screenshot into chat and reports any console errors it found. If the app is healthy, introduce a small defect first (for example, reference an undefined property in a component) so there is a real error to catch.

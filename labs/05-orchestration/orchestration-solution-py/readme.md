@@ -6,10 +6,10 @@ This folder is the reference solution for [the Python lab](../readme-py.md). You
 
 ## How to run
 
-Python 3.10 or later, standard library only. From the repo root:
+Python 3.10 or later, standard library only. From the lab's folder:
 
 ```powershell
-python labs/05-orchestration/orchestration-solution-py/app.py
+python orchestration-solution-py/app.py
 ```
 
 Open <http://127.0.0.1:8000/> and press `Ctrl+C` in the terminal to stop the server.

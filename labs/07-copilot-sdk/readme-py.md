@@ -8,7 +8,7 @@ In this exercise, you integrate an AI-powered customer support agent into the Co
 
 This exercise should take approximately **60** minutes to complete.
 
-> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can <a href="https://github.com/" target="_blank">sign up</a> for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
+> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can [sign up](https://github.com/) for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
 
 ## Before you start
 
@@ -65,10 +65,10 @@ Use the following steps to complete this task:
 
 1. Copy the starter application from this repository into a folder named **ContosoShop**, and then open it in Visual Studio Code.
 
-    Replace `<path-to-this-repo>` with the location of your clone of this class repository.
+    Replace `<path-to-this-lab>` with the location of this lab's folder.
 
     ```powershell
-    Copy-Item -Recurse <path-to-this-repo>\labs\07-copilot-sdk\contososhop-py C:\TrainingProjects\ContosoShop
+    Copy-Item -Recurse <path-to-this-lab>\contososhop-py C:\TrainingProjects\ContosoShop
     cd ContosoShop
     code .
     ```
@@ -210,7 +210,7 @@ Use the following steps to complete this task:
     copilot --version
     ```
 
-    You should see a version number (for example, `GitHub Copilot CLI 1.0.88`). If the command isn't found, use the following instructions to finish preparing the lab environment <a href="https://go.microsoft.com/fwlink/?linkid=2352210" target="_blank">Configure your GitHub Copilot SDK lab environment</a>.
+    You should see a version number (for example, `GitHub Copilot CLI 1.0.88`). If the command isn't found, use the following instructions to finish preparing the lab environment [Configure your GitHub Copilot SDK lab environment](https://go.microsoft.com/fwlink/?linkid=2352210).
 
     > **NOTE**: The Python SDK downloads and caches its own copy of the Copilot runtime the first time a client starts, and it talks to that runtime in server mode. It reuses the credentials you signed in with in the Copilot CLI, which is why the CLI still needs to be installed and signed in.
 

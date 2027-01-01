@@ -6,10 +6,10 @@ The starter app is [webapi-py](webapi-py/), a FastAPI Travel Weather API. The fi
 
 ## Demo
 
-Run these from the repository root. The virtual environment does not exist yet, so create it first.
+Run these from this lab's folder. The virtual environment does not exist yet, so create it first.
 
 ```powershell
-cd labs\02-assisted-coding\webapi-py
+cd webapi-py
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt

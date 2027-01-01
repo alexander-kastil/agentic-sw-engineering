@@ -7,7 +7,7 @@ Create deployment scripts based on existing code. The picture-optimizer project 
 Use this prompt to generate a provisioning script from your source code:
 
 ```prompt
-Analyze the .NET worker service in demos\07-agentic-devops\01-iac\01-azure-cli\picture-optimizer and generate a create-bindings-app.azcli script that:
+Analyze the .NET worker service in picture-optimizer and generate a create-bindings-app.azcli script that:
 - Creates a resource group and storage account
 - Sets up blob storage containers matching the input and output folders the service is configured with
 - Uploads the sample pictures from ./food-pictures into the input container

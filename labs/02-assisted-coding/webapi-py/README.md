@@ -15,7 +15,7 @@ Gain more practical experience by using this repository that contains a Python W
 ## Run the application
 
 ```powershell
-cd labs\02-assisted-coding\webapi-py
+cd webapi-py
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt

@@ -43,7 +43,7 @@ Checkpoints are the undo. Restoring one rolls back the affected workspace files 
 
 Goal: run a real task locally, tune the approval gate, and recover from a bad turn.
 
-1. Open a project from `src/` (for example `doubler-api` or `tasks-ui`) and start an Agent Mode session at Manual permissions.
+1. Open a project from `src/` (for example `doubler-api` or `copilot-api`) and start an Agent Mode session at Manual permissions.
 2. Give the agent a bounded task with a verifiable outcome, such as "add a health endpoint and a test that proves it returns 200", and watch each tool call and approval prompt.
 3. Count how often you approved a harmless read-only command, add those to `chat.tools.terminal.autoApprove` as `true`, and confirm the next run stops asking.
 4. Mid-run, steer the agent with a correction and watch it change course inside the same request. Then queue a follow-up and confirm it waits.

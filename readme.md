@@ -1,6 +1,6 @@
-# Master Class: Agentic Software Engineering with GitHub Copilot
+# Agentic Software Engineering with GitHub Copilot
 
-Companion Material for Class Delivery by [Alexander Kastil](https://www.integrations.at/kontakt-impressum.aspx)
+Companion Material for Class Delivery by [Alexander Kastil](https://integrations.at/compliance/impressum/)
 
 ## Modules
 

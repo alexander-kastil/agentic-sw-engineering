@@ -44,7 +44,7 @@ No migration generator is used. The same rule as the .NET solution applies: sche
 
 ## Run and verify
 
-Requires Python 3.10 or later. Run every command from `labs/03-harness/harness-solution/product-inventory-py` in PowerShell 7.
+Requires Python 3.10 or later. Run every command from `harness-solution/product-inventory-py` in PowerShell 7.
 
 1. Create a virtual environment and install FastAPI and Uvicorn:
 

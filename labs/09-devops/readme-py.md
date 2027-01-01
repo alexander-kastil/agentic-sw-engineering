@@ -10,7 +10,7 @@ This exercise should take approximately **40** minutes to complete.
 
 The starter application is checked in at [contososhopeasy-py/](contososhopeasy-py/README.md). A reference solution, including a pytest suite that proves both fixes, is checked in at [devops-solution-py/](devops-solution-py/readme.md). Your own run produces the same changes in your own ResolveGitHubIssues repository; the solution folder is there to compare against, not to copy from.
 
-> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can <a href="https://github.com/" target="_blank">sign up</a> for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
+> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can [sign up](https://github.com/) for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
 
 ## Before you start
 
@@ -24,13 +24,13 @@ Your lab environment MUST include the following resources:
 
 If you're using a local PC as a lab environment for this exercise:
 
-- For help with configuring your local PC as your lab environment, open the following link in a browser: <a href="https://go.microsoft.com/fwlink/?linkid=2320147" target="_blank">Configure your lab environment resources</a>.
+- For help with configuring your local PC as your lab environment, open the following link in a browser: [Configure your lab environment resources](https://go.microsoft.com/fwlink/?linkid=2320147).
 
-- For help with enabling your GitHub Copilot subscription in Visual Studio Code, open the following link in a browser: <a href="https://go.microsoft.com/fwlink/?linkid=2320158" target="_blank">Enable GitHub Copilot within Visual Studio Code</a>.
+- For help with enabling your GitHub Copilot subscription in Visual Studio Code, open the following link in a browser: [Enable GitHub Copilot within Visual Studio Code](https://go.microsoft.com/fwlink/?linkid=2320158).
 
 If you're using a hosted lab environment for this exercise:
 
-- For help with enabling your GitHub Copilot subscription in Visual Studio Code, paste the following URL into a browser's site navigation bar: <a href="https://go.microsoft.com/fwlink/?linkid=2320158" target="_blank">Enable GitHub Copilot within Visual Studio Code</a>.
+- For help with enabling your GitHub Copilot subscription in Visual Studio Code, paste the following URL into a browser's site navigation bar: [Enable GitHub Copilot within Visual Studio Code](https://go.microsoft.com/fwlink/?linkid=2320158).
 
 - To ensure that Git is configured to use your name and email address:
 
@@ -86,11 +86,11 @@ Use the following steps to complete this task:
 
 1. Open a terminal, copy the starter application into a folder named **ResolveGitHubIssues**, and push it to your new repository.
 
-    For example, in Windows PowerShell (replace `<path-to-this-repo>` with the location of your clone of this class repository, and **your-username** with your GitHub username):
+    For example, in Windows PowerShell (replace `<path-to-this-lab>` with the location of this lab's folder, and **your-username** with your GitHub username):
 
     ```powershell
     New-Item -ItemType Directory -Force C:\TrainingProjects
-    Copy-Item -Recurse <path-to-this-repo>\labs\09-devops\contososhopeasy-py C:\TrainingProjects\ResolveGitHubIssues
+    Copy-Item -Recurse <path-to-this-lab>\contososhopeasy-py C:\TrainingProjects\ResolveGitHubIssues
     cd C:\TrainingProjects\ResolveGitHubIssues
     git init -b main
     git add .

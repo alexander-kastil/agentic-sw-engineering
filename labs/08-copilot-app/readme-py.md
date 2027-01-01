@@ -282,6 +282,6 @@ Next: take the same validation loop to [Agentic DevOps](../../demos/07-agentic-d
 - [GitHub Copilot app changelog](https://github.com/github/app/blob/main/changelog.md) - the release-by-release record this lab tracks at v1.1.14
 - [Reviewing proposed changes in a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) - reading a diff and handling outdated review comments before merging
 - [VS Code 1.135 release notes](https://code.visualstudio.com/updates/v1_135) - `chat.agentSessions.showExternal` and continuing external agent sessions in the editor
-- [Sessions from Issues, Prompts & Pull Requests](../../demos/06-copilot-app/02-sessions/) - the three entry points and the worktree versus clone choice
-- [The Validation Loop](../../demos/06-copilot-app/03-validation-loop/) - what each in-session capability answers and why Agent Merge is not a correctness check
-- [Configuring the App: Customize, Permissions & Models](../../demos/06-copilot-app/06-configuration/) - the permission modes and the composer menu this lab sets in Step 1
+- [Sessions from Issues, Prompts & Pull Requests](../../demos/06-copilot-app/04-sessions/) - the three entry points and the worktree versus clone choice
+- [The Validation Loop](../../demos/06-copilot-app/05-validation-loop/) - what each in-session capability answers and why Agent Merge is not a correctness check
+- [Configuring the App: Customize, Permissions & Models](../../demos/06-copilot-app/04-sessions/readme.md#permission-modes-decide-how-far-an-agent-goes) - the permission modes and the composer menu this lab sets in Step 1

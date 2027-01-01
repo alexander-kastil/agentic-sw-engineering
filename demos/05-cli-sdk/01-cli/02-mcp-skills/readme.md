@@ -63,7 +63,7 @@ Expected result: a `microsoft-learn` entry under the top-level `mcpServers` key,
 ### Step 3: Confirm the CLI sees the project skill
 
 ```bash
-cd demos/05-cli-sdk/01-cli/02-mcp-skills/mcp-skills-solution
+cd mcp-skills-solution
 copilot skill list
 ```
 

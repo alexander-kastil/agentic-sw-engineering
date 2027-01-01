@@ -1,5 +1,6 @@
 # Upgrading & Modernization
 
+[Python version](./readme-py.md)
 
 This module demonstrates both the Semantic Kernel version (sk-students-ai) and the modernized Microsoft Agent Framework version (maf-students-ai), showing side-by-side how the same RAG-based student roster application evolves with the new framework.
 
@@ -46,7 +47,7 @@ Update authentication to use DefaultAzureCredential. Remove hardcoded API key co
 Use Microsoft Learn MCP to find best practices for Azure authentication in Agent Framework applications. Why is DefaultAzureCredential preferred over API key configuration? What security benefits does it provide?
 ```
 
-Register the agent as a singleton service. Update dependency injection configuration to use builder.Services.AddSingleton<AIAgent>(). Use Microsoft Learn MCP to understand service lifetime management in Agent Framework applications.
+Register the agent as a singleton service. Update dependency injection configuration to use `builder.Services.AddSingleton<AIAgent>()`. Use Microsoft Learn MCP to understand service lifetime management in Agent Framework applications.
 
 ```
 Use Microsoft Learn MCP to find documentation on dependency injection patterns for Microsoft Agent Framework. How should agents be registered in the dependency injection container? What are the implications of different service lifetimes?

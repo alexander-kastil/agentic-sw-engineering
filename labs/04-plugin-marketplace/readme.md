@@ -33,17 +33,17 @@ Work in a copy of [team-plugins/](team-plugins/) outside this repository; the fi
 
 The starter holds two finished Agent Plugins 1.0 plugins under `plugins/`. Copy it out of the course repository, because it becomes a Git repository of its own in Step 3.
 
-From the root of your clone of this repository, in Bash:
+From this lab's folder, in Bash:
 
 ```bash
-cp -r labs/04-plugin-marketplace/team-plugins ~/team-plugins
+cp -r team-plugins ~/team-plugins
 cd ~/team-plugins
 ```
 
 In PowerShell:
 
 ```powershell
-Copy-Item -Recurse labs/04-plugin-marketplace/team-plugins ~/team-plugins
+Copy-Item -Recurse team-plugins ~/team-plugins
 cd ~/team-plugins
 ```
 

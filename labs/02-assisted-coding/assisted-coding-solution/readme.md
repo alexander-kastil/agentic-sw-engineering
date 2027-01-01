@@ -19,7 +19,7 @@ Requirements: Python 3.10 or newer on the PATH.
 Create the virtual environment and install the dependencies:
 
 ```powershell
-cd labs\02-assisted-coding\assisted-coding-solution
+cd assisted-coding-solution
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt

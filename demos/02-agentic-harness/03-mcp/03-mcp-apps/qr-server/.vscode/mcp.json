@@ -1,0 +1,13 @@
+{
+    "servers": {
+        "qr-code": {
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "run",
+                "server.py",
+                "--stdio"
+            ]
+        }
+    }
+}

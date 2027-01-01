@@ -1,6 +1,6 @@
 # Custom Agents used in this Class
 
-These agents are configured in this repository and optimized for specific development tasks within the AZ-400 DevOps training environment.
+These agents are configured in this repository and optimized for specific development tasks within this class.
 
 | Agent                                                                                               | Purpose                                                                                                                                                                                                                          |
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -59,7 +59,7 @@ Can I install OpenClaw on my Raspberry Pi 4? Check if OpenClaw is available in t
 
 ## Key Topics Covered in This Module
 
-- [GitHub Copilot Agents Documentation](https://docs.github.com/en/copilot/building-copilot-extensions/about-agents)
+- [GitHub Copilot Agents Documentation](https://docs.github.com/en/copilot/concepts/customizations/custom-agents)
 - [Azure CLI Documentation](https://learn.microsoft.com/en-us/cli/azure/)
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 - [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/)

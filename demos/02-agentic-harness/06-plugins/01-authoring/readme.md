@@ -158,7 +158,7 @@ None of those loads the folder you are editing. For that, register the local pat
 ```json
 {
   "chat.pluginLocations": {
-    "demos/02-agentic-harness/06-plugins/01-authoring/demo-quality-plugin": true
+    "<path-to-this-folder>/demo-quality-plugin": true
   }
 }
 ```
@@ -170,7 +170,7 @@ Set the value to `false` to keep a plugin registered but switched off, which is 
 The plugin already ships in this repository, so this walks the parts you can observe rather than having you retype them. Run every command from the plugin folder.
 
 ```bash
-cd demos/02-agentic-harness/06-plugins/01-authoring/demo-quality-plugin
+cd demo-quality-plugin
 ```
 
 ### Step 1: Validate the manifest
@@ -225,7 +225,7 @@ A clean readme produces no output. A failing one produces one line of JSON carry
 A plugin folder sitting in the repository is invisible. Nothing discovers it because it is in the workspace: it has to be registered, and `--plugin-dir` is the way to do that for a plugin you are still editing.
 
 ```bash
-copilot --plugin-dir demos/02-agentic-harness/06-plugins/01-authoring/demo-quality-plugin plugin list
+copilot --plugin-dir . plugin list
 ```
 
 ```text
@@ -239,7 +239,7 @@ External Plugins (via --plugin-dir):
 Now ask the CLI what it actually loaded, which is the only check that distinguishes a plugin it read from one it merely found:
 
 ```bash
-copilot --plugin-dir demos/02-agentic-harness/06-plugins/01-authoring/demo-quality-plugin skill list
+copilot --plugin-dir . skill list
 ```
 
 `demo-readme-check` appears with its description. Run the same command without `--plugin-dir` and it is gone, which is the difference between a capability your plugin supplies and one your workspace already had.
@@ -251,7 +251,7 @@ copilot --plugin-dir demos/02-agentic-harness/06-plugins/01-authoring/demo-quali
 Run the MCP listing with the same flag:
 
 ```bash
-copilot --plugin-dir demos/02-agentic-harness/06-plugins/01-authoring/demo-quality-plugin mcp list
+copilot --plugin-dir . mcp list
 ```
 
 `topic-index` does **not** appear, and that is not a bug in the plugin. The CLI loads MCP servers from installed plugins and from `copilot mcp add`, never from an `mcp.json` file in the workspace, so a plugin's `mcp.json` reaches the CLI only once the plugin is genuinely installed rather than pointed at. The same file does load when a host passes the plugin directory into a session, which is what the SDK's `pluginDirectories` option and the VS Code setting below both do.

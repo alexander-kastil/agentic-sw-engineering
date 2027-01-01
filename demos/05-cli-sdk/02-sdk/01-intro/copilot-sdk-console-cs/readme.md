@@ -15,7 +15,7 @@ This application creates a Copilot session, sends a user prompt, and displays th
 
 1. Navigate to this directory:
    ```bash
-   cd demos/05-cli-sdk/02-sdk/01-intro/copilot-sdk-console-cs
+   cd copilot-sdk-console-cs
    ```
 
 2. Restore dependencies:

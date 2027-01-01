@@ -40,6 +40,6 @@ Some commands produce far more output than a model needs. A full test run, a cle
 
 ## Links & Resources
 
-- [Agent mode in VS Code](https://code.visualstudio.com/docs/copilot/chat/copilot-chat-agent-mode) - how Copilot runs terminal commands during an agent session
+- [Agent mode in VS Code](https://code.visualstudio.com/docs/agents/run/tools) - how Copilot runs terminal commands during an agent session
 
 [← Previous: Pull Requests & Code Reviews](../06-pr-code-review/readme.md) | [Back to Fundamentals](../readme.md)

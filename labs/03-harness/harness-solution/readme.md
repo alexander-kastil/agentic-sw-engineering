@@ -59,7 +59,7 @@ Requires the .NET 10 SDK. Run the commands in PowerShell 7.
 1. Build and start the server, and leave the terminal running:
 
     ```powershell
-    cd labs/03-harness/harness-solution/product-inventory
+    cd harness-solution/product-inventory
     dotnet build ContosoInventory.slnx
     cd ContosoInventory.Server
     dotnet run

@@ -8,7 +8,7 @@ In this exercise, you integrate an AI-powered customer support agent into the Co
 
 This exercise should take approximately **60** minutes to complete.
 
-> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can <a href="https://github.com/" target="_blank">sign up</a> for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
+> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can [sign up](https://github.com/) for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
 
 ## Before you start
 
@@ -20,7 +20,7 @@ Your lab environment MUST include the following resources:
 - Visual Studio Code (version 1.116 or later) with the C# Dev Kit extension.
 - GitHub Copilot CLI installed and authenticated with your GitHub account.
 
-For help with configuring your lab environment, open the following link in a browser: <a href="https://go.microsoft.com/fwlink/?linkid=2352210" target="_blank">Configure your GitHub Copilot SDK lab environment</a>.
+For help with configuring your lab environment, open the following link in a browser: [Configure your GitHub Copilot SDK lab environment](https://go.microsoft.com/fwlink/?linkid=2352210).
 
 A reference solution is checked in at [copilot-sdk-solution/](copilot-sdk-solution/readme.md). Your own run still produces the same files in your own ContosoShop clone; the solution folder is there to compare against, not to copy from.
 
@@ -53,7 +53,7 @@ Use the following steps to complete this task:
 
 1. Open a browser window and navigate to GitHub.com.
 
-    You can log in to your GitHub account using the following URL: <a href="https://github.com/login" target="_blank">GitHub login</a>.
+    You can log in to your GitHub account using the following URL: [GitHub login](https://github.com/login).
 
 1. Sign in to your GitHub account, and then open your repositories tab.
 
@@ -257,7 +257,7 @@ Use the following steps to complete this task:
     copilot --version
     ```
 
-    You should see a version number (for example, `GitHub Copilot CLI 1.0.88`). If the command isn't found, use the following instructions to finish preparing the lab environment <a href="https://go.microsoft.com/fwlink/?linkid=2352210" target="_blank">Configure your GitHub Copilot SDK lab environment</a>.
+    You should see a version number (for example, `GitHub Copilot CLI 1.0.88`). If the command isn't found, use the following instructions to finish preparing the lab environment [Configure your GitHub Copilot SDK lab environment](https://go.microsoft.com/fwlink/?linkid=2352210).
 
     > **NOTE**: The GitHub Copilot SDK communicates with the Copilot CLI in server mode. The SDK manages the CLI process lifecycle automatically, but the CLI must be installed and accessible in your PATH.
 

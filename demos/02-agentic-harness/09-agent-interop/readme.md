@@ -10,11 +10,11 @@ This topic is optional. Nothing else in the module depends on it, and a team run
 
 | GitHub Copilot | Claude Code | Notes |
 |---|---|---|
-| `.github/copilot-instructions.md` (repo root, always on) | `CLAUDE.md` (repo root, always on) | Both are repository-wide files reloaded on every turn. This repository has both, and today they duplicate almost the entire "Hard Rules" and "Working Style" sections. |
+| `.github/copilot-instructions.md` (repo root, always on) | `CLAUDE.md` (repo root, always on) | Both are repository-wide files reloaded on every turn. This repository has both, and today they duplicate rules in the "Hard Rules" and "Working Method" sections. |
 | `.github/instructions/*.instructions.md`, scoped with an `applyTo` glob (10 files here) | No equivalent | Claude Code has no per-file-type instructions mechanism. A rule scoped to `.tsx` or `.sql` files has nowhere Claude-specific to live except restating it in `CLAUDE.md` for every file type it should reach. |
 | `.github/agents/*.agent.md` custom agents (12 files here) | `.claude/agents/*.md` custom agents (5 files here) | Same idea, a named agent with its own model, tool list, and system prompt, but a different filename convention (`.agent.md` under `.github/agents/` versus plain `.md` under `.claude/agents/`) and a different frontmatter shape. |
 | `.github/prompts/*.prompt.md` reusable prompts (8 files here) | `.claude/skills/*/SKILL.md` skills (11 skills here) | Not a like-for-like swap. A prompt file is a single invocable template; a skill is a folder that can carry a `references/` directory and scripts alongside `SKILL.md`. |
-| `.github/hooks/hooks.json` plus a PowerShell script | No equivalent in this repository | `.claude/settings.json` here carries no hook configuration, so nothing on the Claude side intercepts tool calls the way `instructions-guard.ps1` does for Copilot. |
+| `.github/hooks/hooks.json` plus a PowerShell script | No equivalent in this repository | `.claude/settings.json` here carries no hook configuration, so nothing on the Claude side intercepts tool calls the way `copilot-instructions-guard.ps1` does for Copilot. |
 | `.github/copilot/settings.json` | `.claude/settings.json`, `.claude/settings.local.json` | Both are harness-level settings files, but the keys do not correspond. Copilot's carries a model override and a hook kill switch; Claude Code's carries a schema reference and, in the `.local.json` variant, permission and MCP server grants. |
 
 The two conventions differ even where the job is identical. `.github/agents/team-coder.agent.md` opens with `name`, `description`, `model`, and `tools` in its frontmatter; `.claude/agents/angular-agent.md` opens with the same four keys plus an `mcpServers` block that wires in stdio MCP servers directly. A file written for one harness is invisible to the other, so an agent that both harnesses should offer has to be defined twice.
@@ -64,7 +64,7 @@ The formats overlap, which makes it tempting to write everything twice. Duplicat
 | A Claude-Code-specific behaviour: the author's own working-style rules for maintaining this class | `CLAUDE.md` |
 | A personal preference that should not be committed | `.claude/settings.local.json`, or user-level IDE settings, never the repository |
 
-> Note: This repository already pays the duplication cost. `.github/copilot-instructions.md` and the root `CLAUDE.md` both spell out the same "Hard Rules," "Working Style," and "Token Efficiency" sections almost word for word today; only the opening framing, the CICD section, and a couple of Copilot-only lines (the Microsoft Learn MCP rule, the deployment-values rule) differ between them. Moving the shared part into `AGENTS.md` would cut that duplication to one copy.
+> Note: This repository already pays the duplication cost. `.github/copilot-instructions.md` and the root `CLAUDE.md` both carry a "Hard Rules" and a "Working Method" section and repeat some rules word for word today; others (the Microsoft Learn MCP rule, the deployment-values rule) stand only in the Copilot file. Moving the shared part into `AGENTS.md` would cut that duplication to one copy.
 
 ## Picking Which Harness Runs the Session
 
@@ -74,9 +74,9 @@ Sessions started against either target can outlive the editor window. The Agent 
 
 ## Demo: Interop This Repository
 
-1. Open `.github/copilot-instructions.md` and the root `CLAUDE.md` side by side. Mark every rule that is duplicated word for word between the two ("Hard Rules," "Working Style," "Token Efficiency") and every rule that is specific to one harness (the CICD section and the Microsoft Learn MCP rule exist only in the Copilot file).
+1. Open `.github/copilot-instructions.md` and the root `CLAUDE.md` side by side. Mark every rule that is duplicated word for word between the two ("Hard Rules," "Working Method") and every rule that is specific to one harness (the Microsoft Learn MCP rule and the deployment-values rule exist only in the Copilot file).
 2. Create a root `AGENTS.md` and move the duplicated rules into it, leaving the harness-specific lines behind in their original file. Do not duplicate a rule across all three files.
-3. Enable `chat.useAgentsMdFile`, open a fresh session against the Copilot target, and ask it to state the repository's rule on committing without opening any file. Confirm the answer matches the rule now sitting in `AGENTS.md`.
+3. Enable `chat.useAgentsMdFile`, open a fresh session against the Copilot target, and ask it to state the repository's rule on code fences without opening any file. Confirm the answer matches the rule now sitting in `AGENTS.md`.
 4. Switch the Session Target to Claude and ask the identical question. Because Claude Code also reads a root `AGENTS.md`, the answer should match, which is the interop this topic is about.
 5. Open `.github/agents/team-coder.agent.md` and `.claude/agents/angular-agent.md` side by side and compare their frontmatter. The two filename conventions cannot be unified into one file, so an agent that both harnesses should offer has to be defined twice.
 

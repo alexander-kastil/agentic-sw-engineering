@@ -8,7 +8,7 @@ You can access Codespaces from your browser, VS Code, or the GitHub CLI, making 
 
 To launch this repository in GitHub Codespaces, click the button below:
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/alexander-kastil/github-copilot?devcontainer_path=.devcontainer%2Fdevcontainer.json)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/alexander-kastil/agentic-sw-engineering?devcontainer_path=.devcontainer%2Fdevcontainer.json)
 
 This will open the repository in a cloud-based IDE where you can immediately start working with GitHub Copilot for AI-powered code suggestions. The environment is pre-configured with all necessary tools and extensions.
 

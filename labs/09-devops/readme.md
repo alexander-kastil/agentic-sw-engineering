@@ -10,7 +10,7 @@ This exercise should take approximately **40** minutes to complete.
 
 A reference solution is checked in at [devops-solution/](devops-solution/readme.md). Your own run of this exercise still produces the same changes in your own cloned ContosoShopEasy repository; the solution folder is there to compare against, not to copy from.
 
-> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can <a href="https://github.com/" target="_blank">sign up</a> for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
+> **IMPORTANT**: To complete this exercise, you must provide your own GitHub account and GitHub Copilot subscription. If you don't have a GitHub account, you can [sign up](https://github.com/) for a free individual account and use a GitHub Copilot Free plan to complete the exercise. If you have access to a GitHub Copilot Pro, GitHub Copilot Pro+, GitHub Copilot Business, or GitHub Copilot Enterprise subscription from within your lab environment, you can use your existing GitHub Copilot subscription to complete this exercise.
 
 ## Before you start
 
@@ -23,13 +23,13 @@ Your lab environment MUST include the following resources:
 
 If you're using a local PC as a lab environment for this exercise:
 
-- For help with configuring your local PC as your lab environment, open the following link in a browser: <a href="https://go.microsoft.com/fwlink/?linkid=2320147" target="_blank">Configure your lab environment resources</a>.
+- For help with configuring your local PC as your lab environment, open the following link in a browser: [Configure your lab environment resources](https://go.microsoft.com/fwlink/?linkid=2320147).
 
-- For help with enabling your GitHub Copilot subscription in Visual Studio Code, open the following link in a browser: <a href="https://go.microsoft.com/fwlink/?linkid=2320158" target="_blank">Enable GitHub Copilot within Visual Studio Code</a>.
+- For help with enabling your GitHub Copilot subscription in Visual Studio Code, open the following link in a browser: [Enable GitHub Copilot within Visual Studio Code](https://go.microsoft.com/fwlink/?linkid=2320158).
 
 If you're using a hosted lab environment for this exercise:
 
-- For help with enabling your GitHub Copilot subscription in Visual Studio Code, paste the following URL into a browser's site navigation bar: <a href="https://go.microsoft.com/fwlink/?linkid=2320158" target="_blank">Enable GitHub Copilot within Visual Studio Code</a>.
+- For help with enabling your GitHub Copilot subscription in Visual Studio Code, paste the following URL into a browser's site navigation bar: [Enable GitHub Copilot within Visual Studio Code](https://go.microsoft.com/fwlink/?linkid=2320158).
 
 - To ensure that the .NET SDK is configured to use the official NuGet.org repository as a source for downloading and restoring packages:
 

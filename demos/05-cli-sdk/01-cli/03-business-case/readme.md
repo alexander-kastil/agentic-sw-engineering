@@ -46,7 +46,7 @@ The finished harness and scripts for every step below live in [business-case-sol
 To run the solution instead, work from its folder so the CLI discovers the `hr-doc-report` skill:
 
 ```powershell
-cd demos/05-cli-sdk/01-cli/03-business-case/business-case-solution
+cd business-case-solution
 ./register-mcp.ps1
 Connect-MgGraph -Scopes Mail.Send
 ./update-report.ps1
@@ -242,7 +242,7 @@ Then create the task:
 
 - Name: Update HR-Documents Report
 - Trigger: Daily at 8:00 AM (or your preferred time)
-- Action: Run `powershell.exe -File <repo>\demos\05-cli-sdk\01-cli\03-business-case\business-case-solution\update-report.ps1`
+- Action: Run `powershell.exe -File <path-to-this-folder>\business-case-solution\update-report.ps1`
 - Conditions: Run only if user is logged in
 
 That last condition is not a preference. Work IQ and the Graph SDK both cache their tokens in your Windows user profile, and the task can only read that cache while your session is loaded. "Run whether user is logged on or not" makes the task fire into a profile with no tokens and the run dies at the first tool call.

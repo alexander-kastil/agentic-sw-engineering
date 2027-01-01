@@ -6,10 +6,10 @@ This folder is the reference solution for [the lab](../readme.md). Your own run 
 
 ## How to open
 
-Double-click `index.html`, or from the repo root run:
+Double-click `index.html`, or from the lab's folder run:
 
 ```powershell
-start labs/05-orchestration/orchestration-solution/index.html
+start orchestration-solution/index.html
 ```
 
 To open your own run instead:
